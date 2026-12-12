@@ -24,6 +24,30 @@
           "value": "该命题可独立判定七处的取值是否为有理数。"
         }
       },
+      "review": {
+        "boundary_cases": "Seven has real part greater than one, so the defining series from one converges absolutely. In particular the expression uses neither a summand at zero nor evaluation at the pole one.",
+        "correspondence": {
+          "conclusion": "The unique real number represented by the complex value at seven belongs to the complement of the rational numbers.",
+          "correspondence": "The convergent real Dirichlet series gives a witness to the equality at seven, and injectivity of the real-to-complex coercion forces every such witness to be that value. The conjunction therefore holds for some real witness exactly when the value at seven is irrational.",
+          "definitions": "Mathlib's riemannZeta is the complex Riemann zeta function. The predicate Irrational excludes the image of the rational numbers in the real numbers, and the coercion in the equality embeds the real witness into the complex numbers.",
+          "hypotheses": "The source assumes only the standard meaning of the Riemann zeta function. The condition on the real part for the Dirichlet-series formula holds at the fixed input seven, and the target introduces no premise for a solver.",
+          "reviewer": "site-review-Vtgftwr66Tss_K38Eqbg2k7q_9jcLj6-SJf2YFr2FhI",
+          "scope": "The source and target each fix the input seven. The four-value disjunction, the general conjecture for odd integers, and individual results at other inputs have distinct scopes.",
+          "source_statement": "The fixed Formal Conjectures file Particular values of the Riemann zeta function records the individual claim in irrational_seven, lines 47 through 52. Both frozen language versions present the same claim as a yes-or-no question."
+        },
+        "dependencies": "The target imports Mathlib and uses its riemannZeta, Irrational, and the real-to-complex coercion. The cached Mathlib lemma zeta_eq_tsum_one_div_nat_add_one_cpow supplies the series interpretation at seven.",
+        "domains": "The zeta argument is the complex numeral seven with zero imaginary part. The existential witness is real, the zeta equality is complex, and the rational numbers are compared to the witness through their embedding into the real numbers.",
+        "evidence": {
+          "audit_sha256": "dcaa51c03cec673b96c3d68f6833075bca86f0a90a8a62bb1fc416e1608d1961",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9bdd68723494b061910e192f03616a2b92da9215b74790f1ec99849d2f871847"
+        },
+        "nonvacuity": "The real sum of reciprocal seventh powers exists and is the unique possible witness to the equality. It must independently satisfy Irrational for the proposition to hold.",
+        "preparer": "site-publication-310d855dfbcae3d0eca229765772224a1d342245",
+        "reviewer": "site-review-Vtgftwr66Tss_K38Eqbg2k7q_9jcLj6-SJf2YFr2FhI",
+        "source_sha256": "ef8b2dec95d2a59f1700b508b71aedb76d18564e3cf05be9b4d244f422fe2cfd",
+        "target_digest": "1376995848d5671ce808b156f93e79ff3ecb647daf267d3b7dfc7ba4f19b85ca"
+      },
       "source": {
         "authors": [
           "The Formal Conjectures Authors"
@@ -34,7 +58,7 @@
         "revision": "310d855dfbcae3d0eca229765772224a1d342245",
         "sha256": "ef8b2dec95d2a59f1700b508b71aedb76d18564e3cf05be9b4d244f422fe2cfd"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1376995848d5671ce808b156f93e79ff3ecb647daf267d3b7dfc7ba4f19b85ca"
     }
   }
