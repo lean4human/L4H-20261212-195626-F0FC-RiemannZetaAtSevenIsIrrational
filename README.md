@@ -1,3 +1,19 @@
+# Irrationality of the Riemann zeta function at seven
+
+## Original statement
+
+Is $\zeta(7)$ irrational?
+
+## Source or original work
+
+Formal Conjectures, Particular values of the Riemann zeta function, individual assertion at seven.
+
+## Definitions and assumptions
+
+$\zeta$ is the Riemann zeta function. The value is real and given by $\sum_{m=1}^\infty m^{-7}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
