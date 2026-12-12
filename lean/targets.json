@@ -31,8 +31,8 @@
         "locator": "Particular values of the Riemann zeta function, irrational_seven",
         "path": "README.md",
         "prior_credit": "The credited project documents this individual question. Zudilin’s result concerns a disjunction across four values. Fauzan’s later result settles the value at five.",
-        "revision": "01c4c8296435adbea95c43213aded54b574bb6f0",
-        "sha256": "99b7f9b91f215b6f47cd5c3543a8e69a700796d4178ad5a7a91d4eb67a31cf77"
+        "revision": "310d855dfbcae3d0eca229765772224a1d342245",
+        "sha256": "ef8b2dec95d2a59f1700b508b71aedb76d18564e3cf05be9b4d244f422fe2cfd"
       },
       "state": "preparing",
       "target_digest": "1376995848d5671ce808b156f93e79ff3ecb647daf267d3b7dfc7ba4f19b85ca"
