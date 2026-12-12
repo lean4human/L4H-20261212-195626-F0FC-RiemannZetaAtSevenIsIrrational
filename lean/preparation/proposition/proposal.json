@@ -1,0 +1,81 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Is $\\zeta(7)$ irrational?",
+      "id": "irrationality-at-seven",
+      "lean_fragment": "∃ x : ℝ, Irrational x ∧ riemannZeta (7 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$\\zeta$ is the Riemann zeta function. The value is real and given by $\\sum_{m=1}^\\infty m^{-7}$.",
+      "id": "real-dirichlet-series-value",
+      "lean_fragment": "riemannZeta (7 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-310d855dfbcae3d0eca229765772224a1d342245",
+  "reading": {
+    "en": {
+      "contribution": "The formal statement fixes the argument at seven and expresses irrationality of its unique real value.",
+      "credit": "The Formal Conjectures authors document the individual question. Wadim Zudilin proved that at least one of the values at five, seven, nine, and eleven is irrational. Aabir Fauzan's preprint proves irrationality at five.",
+      "motivation": "Results on the abundance of irrational odd zeta values leave room for a particular odd value to be rational. This question asks about the value at seven.",
+      "statement": "Is $\\zeta(7)$ irrational?",
+      "title": "Irrationality of the Riemann zeta function at seven"
+    },
+    "zh": {
+      "contribution": "形式化陈述把自变量固定为七，并以该处唯一实值的无理性作为待判定命题。",
+      "credit": "Formal Conjectures 的作者记录了这道单值问题。瓦迪姆·祖迪林证明了五、七、九、十一处至少有一个无理值。阿比尔·福赞的预印本证明了五处的无理性。",
+      "motivation": "关于奇整数处无理值数量的研究，仍容许某个指定的奇整数处取有理值。这道题单独考察七处的取值。",
+      "statement": "$\\zeta(7)$ 是无理数吗？",
+      "title": "黎曼泽塔函数在七处的无理性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-195626-F0FC-RiemannZetaAtSevenIsIrrational",
+  "review_scope": {
+    "boundary_cases": "Seven has real part greater than one, so the defining series from one converges absolutely. In particular the expression uses neither a summand at zero nor evaluation at the pole one.",
+    "correspondence": {
+      "conclusion": "The unique real number represented by the complex value at seven belongs to the complement of the rational numbers.",
+      "correspondence": "The convergent real Dirichlet series gives a witness to the equality at seven, and injectivity of the real-to-complex coercion forces every such witness to be that value. The conjunction therefore holds for some real witness exactly when the value at seven is irrational.",
+      "definitions": "Mathlib's riemannZeta is the complex Riemann zeta function. The predicate Irrational excludes the image of the rational numbers in the real numbers, and the coercion in the equality embeds the real witness into the complex numbers.",
+      "hypotheses": "The source assumes only the standard meaning of the Riemann zeta function. The condition on the real part for the Dirichlet-series formula holds at the fixed input seven, and the target introduces no premise for a solver.",
+      "reviewer": "site-review-Vtgftwr66Tss_K38Eqbg2k7q_9jcLj6-SJf2YFr2FhI",
+      "scope": "The source and target each fix the input seven. The four-value disjunction, the general conjecture for odd integers, and individual results at other inputs have distinct scopes.",
+      "source_statement": "The fixed Formal Conjectures file Particular values of the Riemann zeta function records the individual claim in irrational_seven, lines 47 through 52. Both frozen language versions present the same claim as a yes-or-no question."
+    },
+    "dependencies": "The target imports Mathlib and uses its riemannZeta, Irrational, and the real-to-complex coercion. The cached Mathlib lemma zeta_eq_tsum_one_div_nat_add_one_cpow supplies the series interpretation at seven.",
+    "domains": "The zeta argument is the complex numeral seven with zero imaginary part. The existential witness is real, the zeta equality is complex, and the rational numbers are compared to the witness through their embedding into the real numbers.",
+    "nonvacuity": "The real sum of reciprocal seventh powers exists and is the unique possible witness to the equality. It must independently satisfy Irrational for the proposition to hold.",
+    "preparer": "site-publication-310d855dfbcae3d0eca229765772224a1d342245",
+    "reviewer": "site-review-Vtgftwr66Tss_K38Eqbg2k7q_9jcLj6-SJf2YFr2FhI",
+    "source_sha256": "ef8b2dec95d2a59f1700b508b71aedb76d18564e3cf05be9b4d244f422fe2cfd",
+    "target_digest": "1376995848d5671ce808b156f93e79ff3ecb647daf267d3b7dfc7ba4f19b85ca"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "The Formal Conjectures Authors"
+    ],
+    "locator": "Particular values of the Riemann zeta function, irrational_seven",
+    "path": "README.md",
+    "prior_credit": "The credited project documents this individual question. Zudilin’s result concerns a disjunction across four values. Fauzan’s later result settles the value at five.",
+    "revision": "310d855dfbcae3d0eca229765772224a1d342245",
+    "sha256": "ef8b2dec95d2a59f1700b508b71aedb76d18564e3cf05be9b4d244f422fe2cfd"
+  },
+  "source_digest": "ef8b2dec95d2a59f1700b508b71aedb76d18564e3cf05be9b4d244f422fe2cfd",
+  "sources": {
+    "README.md": {
+      "sha256": "ef8b2dec95d2a59f1700b508b71aedb76d18564e3cf05be9b4d244f422fe2cfd"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∃ x : ℝ, Irrational x ∧ riemannZeta (7 : ℂ) = (x : ℂ)\n)\n",
+    "state": "preparing",
+    "target_digest": "1376995848d5671ce808b156f93e79ff3ecb647daf267d3b7dfc7ba4f19b85ca"
+  },
+  "target_id": "proposition"
+}

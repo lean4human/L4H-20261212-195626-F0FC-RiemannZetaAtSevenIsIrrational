@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The argument seven lies strictly to the right of the line with real part one, so the pole at one does not affect the existential claim.",
+      "clause": "irrationality-at-seven",
+      "conclusion": "The target holds exactly when the real Riemann zeta value at seven is irrational.",
+      "definitions": "Irrational x asserts that the real witness x is outside the image of the rational numbers, and the complex equality identifies x with the zeta value at seven.",
+      "dependencies": "The target uses the Mathlib definitions and coercion, and the fixed upstream declaration provides the source statement while leaving its proof open.",
+      "hypotheses": "The fixed argument seven lies in the half-plane of absolute convergence, and the proposition has no undischarged hypotheses.",
+      "nonvacuity": "Absolute convergence supplies a real candidate and injectivity makes it unique, so choosing an unrelated irrational real number cannot satisfy the equality.",
+      "quantifiers": "There is exactly one existential quantifier over a real value, and seven is a fixed numeral with no quantification over odd inputs.",
+      "scope_and_credit": "The Formal Conjectures authors document this individual question in irrational_seven. Zudilin's four-value theorem has an admissible witness at five by Fauzan's theorem even if the value at seven is rational. The separate results at three and five and the infinitude of irrational odd zeta values each leave the truth at seven undetermined.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The shifted summation starts at one, and the exponent seven gives convergence by the real p-series criterion.",
+      "clause": "real-dirichlet-series-value",
+      "conclusion": "The equality requires the real witness to be the sum of the reciprocal seventh powers, regarded as a complex number via the standard embedding.",
+      "definitions": "At the complex input seven, the shifted Mathlib Dirichlet-series lemma expresses riemannZeta as the sum of the complex embeddings of the reciprocal seventh powers of positive integers.",
+      "dependencies": "The correspondence uses Mathlib's zeta_eq_tsum_one_div_nat_add_one_cpow at seven and the fact that the continuous real-to-complex embedding preserves the sum of a convergent series.",
+      "hypotheses": "The series lemma requires the real part of the argument to exceed one, which holds since the real part of the numeral seven is seven.",
+      "nonvacuity": "Every summand is real and absolute convergence yields a real sum whose complex embedding is the zeta value at seven.",
+      "quantifiers": "The series index ranges over all positive integers, and the complex equality uses the one real witness bound in the full target.",
+      "scope_and_credit": "The series in the frozen manuscript specifies the meaning and realness of the single zeta value at seven. Its convergence places no restriction on whether the sum is rational.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9bdd68723494b061910e192f03616a2b92da9215b74790f1ec99849d2f871847",
+  "repository": "lean4human/L4H-20261212-195626-F0FC-RiemannZetaAtSevenIsIrrational",
+  "reviewer_operation": "site-review-Vtgftwr66Tss_K38Eqbg2k7q_9jcLj6-SJf2YFr2FhI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "In Formal Conjectures at commit 9bc65daced6ad17f08f3fada894af359ce75c38b, RiemannZetaValues.irrational_seven has the same existential real witness, fixed argument, and two conjuncts as the frozen target. The upstream research-open declaration ends in sorry. The English and Chinese questions both ask for the truth of precisely that proposition. Absolute convergence and the real-to-complex embedding identify the unique candidate witness as the real Dirichlet-series value. A proof of the target answers yes, and a proof of its negation answers no because the unique real value must then be rational by classical logic. Zudilin's 2004 Theorem 3 allows the disjunction to hold through the value at five, while Fauzan's 2026 preprint v1 Theorem 1.1 establishes irrationality at that input alone. Consequently the two results together are compatible with either rationality or irrationality of the value at seven. Rivoal's infinitude result allows the infinitely many irrational values to occur at other odd inputs, and Apéry's theorem fixes the input three. The frozen references credit the Formal Conjectures authors for recording the question, Zudilin for the four-value theorem, and Fauzan for the result at five.",
+  "source_digest": "ef8b2dec95d2a59f1700b508b71aedb76d18564e3cf05be9b4d244f422fe2cfd",
+  "target_id": "proposition"
+}
